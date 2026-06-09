@@ -1,0 +1,7 @@
+Swimming Style Classification - CNN Results
+Samples: 36750 windows
+Folds: 40
+Accuracy: 0.9660
+Macro F1: 0.9561
+Baseline: 0.4199
+Improvement: 54.6%
